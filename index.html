@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width,initial-scale=1">
+	<title>Aaron's Portfolio</title>
+	<meta name="description" content="Portfolio of Aaron — projects, about, and contact">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container header-inner">
+			<h1 class="logo">Aaron</h1>
+			<nav class="nav" id="nav" role="navigation">
+				<a href="#about">About</a>
+				<a href="#projects">Projects</a>
+				<a href="#contact">Socials</a>
+			</nav>
+			<button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">☰</button>
+		</div>
+	</header>
+
+	<main>
+		<section class="hero">
+			<div class="container hero-inner">
+				<img src="Aaron_Photo.jpg" alt="Aaron portrait" class="hero-photo">
+				<div class="hero-copy">
+					<h2>Hi, I'm Aaron</h2>
+					<p>Web developer building simple, accessible, and responsive experiences.</p>
+					<a class="btn" href="#projects">See my projects</a>
+				</div>
+			</div>
+		</section>
+
+		<section id="about" class="container about">
+			<h3>About</h3>
+			<p>I am a 4th-year Computer Science student with a strong interest in building practical and efficient software solutions. I enjoy developing systems that solve real-world problems, particularly in web development using technologies like PHP, MySQL, JavaScript, HTML, and CSS.
+
+Throughout my academic journey, I have worked on projects such as attendance management systems, loan request approval systems, and other database-driven applications. These experiences helped me strengthen my skills in CRUD operations, system logic, and backend development.
+
+I am passionate about continuously learning and improving my skills, especially in writing clean, functional code and creating user-friendly interfaces. I am currently seeking opportunities where I can apply my knowledge, gain real-world experience, and grow as a developer.
+</p>
+		</section>
+
+		<section id="projects" class="container projects">
+			<h3>Projects</h3>
+			<div class="grid">
+				<article class="card">
+					<h4>Bubblelicious</h4>
+					<p>Bubblelicious is a vibrant bubble tea brand offering high-quality, refreshing drinks—from classic milk teas to fruity blends—crafted with carefully selected ingredients. This system is a Point of Sale (POS) system designed to streamline ordering, customization, and transactions, ensuring a smooth and efficient customer experience while delivering a fun and satisfying burst of happiness in every sip.</p>
+				</article>
+				<article class="card">
+					<h4>Cuisining</h4>
+					<p>CuiSining is a web-based 3D simulation game designed to assess the user's cooking knowledge and experience. Through interactive training, the game provides a set of instructions to guide players, helping them better understand cooking techniques and processes. 
+                    </p>
+				</article>
+				<article class="card">
+					<h4>VegoBolt</h4>
+					<p>VegoBolt is an innovative IoT-assisted system designed to convert waste cooking oil into usable electrical energy. Developed as a sustainable, community-focused solution, the system addresses two major problems: improper disposal of used cooking oil and limited access to alternative energy sources.</p>
+				</article>
+			</div>
+
+			<!-- Project image placeholders (external SVG files) -->
+			<div class="project-placeholders" aria-label="Project images">
+				<figure class="placeholder">
+					<img src="bubblelicious.jpg" alt="Bubblelicious project image">
+					<figcaption>Bubblelicious</figcaption>
+				</figure>
+
+				<figure class="placeholder">
+					<img src="cuisining.jpg" alt="Cuisining project image">
+					<figcaption>Cuisining</figcaption>
+				</figure>
+
+				<figure class="placeholder">
+					<img src="vegobolt.jpg" alt="VegoBolt project image">
+					<figcaption>VegoBolt</figcaption>
+				</figure>
+			</div>
+		</section>
+
+		<section id="tech" class="container tech">
+			<h3>Tech Stack</h3>
+			<div class="tech-grid" role="list">
+				<a class="tech-card" role="listitem" href="https://react.dev/" target="_blank" rel="noopener noreferrer" aria-label="React">
+					<span class="sr-only">React</span>
+					<svg viewBox="0 0 841.9 595.3" width="64" height="46" aria-hidden="false" focusable="false" xmlns="http://www.w3.org/2000/svg">
+						<title>React</title>
+						<g fill="#61DAFB">
+							<circle cx="420.9" cy="296.5" r="45.7" />
+						</g>
+						<g fill="none" stroke="#61DAFB" stroke-width="24" stroke-linecap="round" stroke-linejoin="round">
+							<ellipse cx="420.9" cy="296.5" rx="234.5" ry="80.1" />
+							<ellipse cx="420.9" cy="296.5" rx="234.5" ry="80.1" transform="rotate(60 420.9 296.5)" />
+							<ellipse cx="420.9" cy="296.5" rx="234.5" ry="80.1" transform="rotate(120 420.9 296.5)" />
+						</g>
+					</svg>
+				</a>
+
+
+
+				<a class="tech-card" role="listitem" href="https://flutter.dev/" target="_blank" rel="noopener noreferrer" aria-label="Flutter">
+					<span class="sr-only">Flutter</span>
+					<svg viewBox="0 0 256 256" width="64" height="46" aria-hidden="false" focusable="false" xmlns="http://www.w3.org/2000/svg">
+						<title>Flutter</title>
+						<g fill="none" fill-rule="evenodd">
+							<path d="M33 132 L133 32 L153 52 L53 152z" fill="#02569B"/>
+							<path d="M123 212 L223 112 L203 92 L103 192z" fill="#42A5F5"/>
+							<path d="M103 192 L153 142 L173 162 L123 212z" fill="#02569B"/>
+						</g>
+					</svg>
+				</a>
+
+				<a class="tech-card" role="listitem" href="https://www.oracle.com/java/" target="_blank" rel="noopener noreferrer" aria-label="Java">
+					<span class="sr-only">Java</span>
+					<svg viewBox="0 0 64 64" width="56" height="46" aria-hidden="false" focusable="false" xmlns="http://www.w3.org/2000/svg">
+						<title>Java</title>
+						<g fill="#5382A1">
+							<path d="M16 36c0 6 8 10 16 10s16-4 16-10c0-3-3-6-8-7 5-1 8-4 8-7 0-7-12-8-16-8s-16 1-16 8c0 3 3 6 8 7-5 1-8 4-8 7z"/>
+							<path d="M28 18c2 1 6 2 10 0" fill="none" stroke="#7ea1b7" stroke-width="1.5" stroke-linecap="round"/>
+						</g>
+					</svg>
+				</a>
+
+				<a class="tech-card" role="listitem" href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" aria-label="JavaScript">
+					<span class="sr-only">JavaScript</span>
+					<svg viewBox="0 0 256 256" width="64" height="46" aria-hidden="false" focusable="false" xmlns="http://www.w3.org/2000/svg">
+						<title>JavaScript</title>
+						<rect width="256" height="256" rx="32" fill="#F7DF1E"></rect>
+						<text x="50%" y="62%" font-family="Segoe UI,Arial" font-weight="700" font-size="120" text-anchor="middle" fill="#000">JS</text>
+					</svg>
+				</a>
+
+				<a class="tech-card" role="listitem" href="https://www.php.net/" target="_blank" rel="noopener noreferrer" aria-label="PHP">
+					<span class="sr-only">PHP</span>
+					<svg viewBox="0 0 256 256" width="64" height="46" aria-hidden="false" focusable="false" xmlns="http://www.w3.org/2000/svg">
+						<title>PHP</title>
+						<ellipse cx="128" cy="128" rx="96" ry="56" fill="#8892BF" />
+						<text x="128" y="152" font-size="64" text-anchor="middle" fill="#fff" font-family="Segoe UI,Arial" font-weight="700">php</text>
+					</svg>
+				</a>
+			</div>
+		</section>
+
+		<section id="contact" class="container contact">
+			<h3>Socials</h3>
+			<div class="socials" role="list">
+				<a href="https://www.facebook.com/share/1G4fSmVmvK/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" role="listitem">
+					<span class="sr-only">Facebook</span>
+					<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" focusable="false">
+						<path fill="#1877F2" d="M22 12a10 10 0 1 0-11.5 9.9v-7h-2.2v-2.9h2.2V9.3c0-2.2 1.3-3.4 3.3-3.4.95 0 1.95.17 1.95.17v2.1h-1.08c-1.06 0-1.39.66-1.39 1.34v1.62h2.37l-.38 2.9h-1.99v7A10 10 0 0 0 22 12z"/>
+					</svg>
+				</a>
+
+				<a href="https://www.instagram.com/matiuman_?igsh=MWczbW9ya210N3A0dQ==" target="_blank" rel="noopener noreferrer" aria-label="Instagram" role="listitem">
+					<span class="sr-only">Instagram</span>
+					<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" focusable="false">
+						<linearGradient id="igGrad" x1="0" x2="1" y1="0" y2="1">
+							<stop offset="0" stop-color="#f58529"/>
+							<stop offset="0.5" stop-color="#dd2a7b"/>
+							<stop offset="1" stop-color="#8134af"/>
+						</linearGradient>
+						<rect width="24" height="24" rx="5" fill="url(#igGrad)"/>
+						<path d="M12 7.2a4.8 4.8 0 1 0 0 9.6 4.8 4.8 0 0 0 0-9.6zm0 7.9a3.1 3.1 0 1 1 0-6.2 3.1 3.1 0 0 1 0 6.2z" fill="#fff"/>
+						<circle cx="17.8" cy="6.2" r="0.9" fill="#fff"/>
+					</svg>
+				</a>
+
+				<a href="https://www.linkedin.com/in/michaelaarontiu" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" role="listitem">
+					<span class="sr-only">LinkedIn</span>
+					<svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="false" focusable="false">
+						<rect width="24" height="24" rx="4" fill="#0A66C2" />
+						<path d="M6.5 9.5h2.5v8H6.5v-8zM7.75 6.5a1.25 1.25 0 1 0 0 2.5 1.25 1.25 0 0 0 0-2.5zM11 9.5h2.3v1.1h.03c.32-.6 1.1-1.23 2.27-1.23 2.43 0 2.88 1.6 2.88 3.68v4.45h-2.5v-3.94c0-.94-.02-2.15-1.31-2.15-1.31 0-1.51 1.02-1.51 2.06v4.03h-2.5v-8z" fill="#fff"/>
+					</svg>
+				</a>
+
+			</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<small>&copy; <span id="year"></span> Aaron — Built with HTML, CSS, JS</small>
+		</div>
+	</footer>
+
+
+		<!-- Lightbox modal for project previews -->
+		<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-label="Project preview">
+			<button class="lightbox-close" aria-label="Close preview">×</button>
+			<div class="lightbox-content">
+				<img id="lightbox-image" src="" alt="Project preview image">
+				<p id="lightbox-caption"></p>
+			</div>
+		</div>
+
+		<script src="script.js"></script>
+</body>
+</html>
